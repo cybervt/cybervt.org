@@ -1,23 +1,5 @@
 [
   {
-    "title": "Cyber101",
-    "date": "2026-09-08",
-    "time": "18:00",
-    "endTime": "19:00",
-    "location": "",
-    "description": "",
-    "zoomLink": null
-  },
-  {
-    "title": "Cyber101 - Setting Up VMs",
-    "date": "2026-09-08",
-    "time": "20:00",
-    "endTime": "21:00",
-    "location": "",
-    "description": "",
-    "zoomLink": null
-  },
-  {
     "title": "CTF Meetings",
     "date": "2026-09-09",
     "time": "18:00",
