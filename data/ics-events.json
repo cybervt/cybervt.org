@@ -1,32 +1,5 @@
 [
   {
-    "title": "GBM",
-    "date": "2026-09-15",
-    "time": "18:00",
-    "endTime": "19:00",
-    "location": "",
-    "description": "",
-    "zoomLink": null
-  },
-  {
-    "title": "Engineer Expo",
-    "date": "2026-09-15",
-    "time": "10:00",
-    "endTime": "16:00",
-    "location": "",
-    "description": "",
-    "zoomLink": null
-  },
-  {
-    "title": "Guest Speaker",
-    "date": "2026-09-15",
-    "time": "18:00",
-    "endTime": "19:00",
-    "location": "",
-    "description": "",
-    "zoomLink": null
-  },
-  {
     "title": "CTF Meetings",
     "date": "2026-09-16",
     "time": "18:00",
