@@ -1,23 +1,5 @@
 [
   {
-    "title": "CTF Meetings",
-    "date": "2026-09-23",
-    "time": "18:00",
-    "endTime": "19:00",
-    "location": "",
-    "description": "",
-    "zoomLink": null
-  },
-  {
-    "title": "CTF Meetings - Password Cracking",
-    "date": "2026-09-23",
-    "time": "18:00",
-    "endTime": "19:00",
-    "location": "",
-    "description": "",
-    "zoomLink": null
-  },
-  {
     "title": "Attack/Defense Meetings",
     "date": "2026-09-24",
     "time": "18:00",
